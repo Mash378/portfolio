@@ -9,9 +9,16 @@ export const siteConfig = {
     github: "https://github.com/Mash378",
   },
   aboutMe:
-    "Hi, I’m Mashroor Newaz, a senior at the University of Florida majoring in Computer Science with a minor in Physics. My interests lie in artificial intelligence and machine learning, algorithms, and software engineering. I’m driven by curiosity—whether it’s understanding complex systems or building tools and programs that bring ideas to life.",
-  skills: ["Javascript", "React Native", "Node.js", "Python", "scikit-learn", "Docker"],
+    "Hi, I’m Mashroor Newaz, a recent Computer Science graduate from the University of Florida. I enjoy creating software and understanding the computer science principles that make it work.",
+  skills: ["Python", "C/C++", "Javascript", "React", "Node.js", "FastAPI", "scikit-learn", "Docker"],
   projects: [
+    {
+      name: "Mindful Moves",
+      description:
+        "An AI-powered chess platform that enables users to play against multiple LLM-powered opponents.",
+      link: "https://github.com/Mash378/MindfulMoves",
+      skills: ["Python", "FastAPI", "Github Actions", "REST APIs", "Data Engineering"]
+    },
     {
       name: "DoorDash Delivery",
       description:
@@ -36,13 +43,23 @@ export const siteConfig = {
   ],
   experience: [
     {
+      company: "Dept. of Geography, University of Florida",
+      title: "Research Assistant",
+      dateRange: "May 2025 - August 2026",
+      bullets: [
+        "Modified DeepMind’s GenCast to run on NVIDIA GPUs (JAX with CUDA 12) on UF’s HiPerGator cluster, enabling ensemble forecasting for the lab.",
+        "Automated collection and cleaning of ERA5 reanalysis and NASA IMERG satellite data, resolving mismatched grid and coordinate conventions and regridding to the model’s resolution.",
+        "Verified forecasts of the July 2025 Texas flood against satellite observations, achieving a fractional skill score of 0.88 and detecting 79% of rain events."
+      ]
+    },
+    {
       company: "Bideshi",
       title: "Software Developer Intern",
       dateRange: "July 2025 - September 2025",
       bullets: [
-        "Implemented an email capture system with custom integrations, generating 75 monthly signups and strengthening customer retention",
-        "Integrated a product review feature using API integration and template customization, increasing sales by 24%",
-        "Implemented Google OAuth for seamless user authentication and faster onboarding",
+        "Built and shipped responsive article page templates (Liquid, HTML, CSS), scaling site traffic to 7.6K monthly sessions, a 215% increase, during internship.",
+        "mplemented Google OAuth login and an email-capture flow, adding ˜75 newsletter sign-ups per month and reducing password-reset requests.",
+        "Integrated a third-party reviews API into product pages by customizing template, displaying ratings on products.",
       ],
     },
     {
@@ -60,11 +77,10 @@ export const siteConfig = {
       title: "Software Engineering Intern",
       dateRange: "May 2023 - Aug 2023",
       bullets: [
-        "Automated extraction of data from sport websites using Selenium, reducing manual input by 90%",
-        "Designed and populated a SQLite database with 20K+, enabling faster and more efficient data retrieval",
-        "Built a Flask backend that reduced page load time by 15% and supported scalability",
-        "{Developed a fully functional navigation component that streamlined access to content via JSON API responses",
-      ],
+        "Automated extraction of data from 5 sport websites using Selenium, reducing manual input by 90%.",
+        "Designed a SQLite schema and loaded 20K+ records, improving query time and reliability through indexing.",
+        "Built a Flask backend serving JSON to a dynamic navigation component, reducing page load time by 15%"
+      ]
     },
   ],
   education: [
