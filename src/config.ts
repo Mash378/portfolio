@@ -10,7 +10,7 @@ export const siteConfig = {
   },
   aboutMe:
     "Hi, I’m Mashroor Newaz, a recent Computer Science graduate from the University of Florida. I enjoy creating software and understanding the computer science principles that make it work.",
-  skills: ["Python", "C/C++", "Javascript", "React", "Node.js", "FastAPI", "scikit-learn", "Docker"],
+  skills: ["Python", "C/C++", "Javascript", "React", "Node.js", "PostgreSQL", "MongoDB", "FastAPI", "scikit-learn", "Docker"],
   projects: [
     {
       name: "Mindful Moves",
